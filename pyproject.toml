@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdview-terminal"
+version = "1.0.1"
+description = "Render Markdown in a terminal"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["rich>=13.9.4,<15"]
+
+[project.scripts]
+mdview = "mdview:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["mdview"]
